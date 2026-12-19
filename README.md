@@ -6,7 +6,7 @@ The TypeScript client is [`@tahbeer/sdk`](https://www.npmjs.com/package/@tahbeer
 عملاء مولَّدون لواجهة تحبير البرمجية بثلاث لغات. لا تعدّل هذا المستودع يدوياً: كل ملف فيه يُولَّد من وثيقة
 OpenAPI في المستودع الرئيسي مع كل إصدار.
 
-Version: **0.14.0** · API reference: <https://tahbeer.org/en/developers> · OpenAPI: <https://api.tahbeer.org/v1/openapi.json>
+Version: **0.14.1** · API reference: <https://tahbeer.org/en/developers> · OpenAPI: <https://api.tahbeer.org/v1/openapi.json>
 
 ## Keys
 
@@ -18,7 +18,7 @@ Reads work without a key, at a low per-IP limit. A free key raises the limits: s
 
 ```yaml
 dependencies:
-  tahbeer: ^0.14.0
+  tahbeer: ^0.14.1
 ```
 
 ```dart
@@ -32,7 +32,7 @@ print(res.data?.data.url);
 ## Swift (Swift Package Manager)
 
 ```swift
-.package(url: "https://github.com/jehad2/tahbeer-sdks.git", from: "0.14.0")
+.package(url: "https://github.com/jehad2/tahbeer-sdks.git", from: "0.14.1")
 // target dependency: .product(name: "Tahbeer", package: "tahbeer-sdks")
 ```
 
@@ -48,7 +48,7 @@ print(file.data.url)
 
 ```kotlin
 repositories { maven("https://jitpack.io") }
-dependencies { implementation("com.github.jehad2/tahbeer-sdks:v0.14.0") }
+dependencies { implementation("com.github.jehad2/tahbeer-sdks:v0.14.1") }
 ```
 
 ```kotlin
