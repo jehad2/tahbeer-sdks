@@ -1,0 +1,13 @@
+# نشر عميل Dart على pub.dev عند وسم vX.Y.Z، بلا رمز: pub.dev يثق بهذا المستودع عبر OIDC.
+# يُفعَّل مرة واحدة من صفحة الحزمة على pub.dev (Admin → Automated publishing) بعد أول نشر يدوي.
+name: publish-dart
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+jobs:
+  publish:
+    permissions:
+      id-token: write
+    uses: dart-lang/setup-dart/.github/workflows/publish.yml@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1.9.0
+    with:
+      working-directory: dart

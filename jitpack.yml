@@ -1,0 +1,5 @@
+# JitPack يبني عميل Kotlin من الوسم: com.github.jehad2/tahbeer-sdks:<tag>
+jdk:
+  - openjdk21
+install:
+  - cd kotlin && gradle wrapper --gradle-version 8.14.5 && ./gradlew publishToMavenLocal -x test
